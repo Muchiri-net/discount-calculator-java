@@ -3,16 +3,12 @@
  J77-10559-2024
  A PROGRAM TO COMPUTE DISCOUNT ON PURCHASED AMOUNT
  */
-
-
-
 import java.util.Scanner;
 public class discount{
 public static void main(String[] args) {
     Scanner scanner=new Scanner(System.in);
     double discount,amount,amountToPay;
     String name;
-
 //PROMPT USER TO ENTER NAME
 System.out.println("Enter  Your Name:");
  name = scanner.nextLine(); 
@@ -32,7 +28,6 @@ else{
 
 }
 amountToPay = amount-discount;
-
 //OUTPUTS
 System.out.println("Initial amouunt:" + amount);
 System.out.println("discount:" + discount);
